@@ -1,6 +1,6 @@
 {
-	"build": 8,
+	"build": 9,
 	"min_apk": 7,
-	"file": "patches/build-8.pck",
-	"notes": "First over-the-air update: updater test hook. No gameplay changes."
+	"file": "patches/build-9.pck",
+	"notes": "Beta feedback form (dock menu and pause menu). Touch buttons hidden behind menus."
 }

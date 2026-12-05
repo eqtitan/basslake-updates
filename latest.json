@@ -1,6 +1,6 @@
 {
-	"build": 7,
+	"build": 8,
 	"min_apk": 7,
-	"file": "patches/build-7.pck",
-	"notes": "Baseline for APK 0.5.1: weather, faster reeling, in-game updater."
+	"file": "patches/build-8.pck",
+	"notes": "First over-the-air update: updater test hook. No gameplay changes."
 }

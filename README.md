@@ -6,3 +6,7 @@ Update files for the Bass Lake prototype's in-game updater. This branch (`update
 - `patches/build-N.pck`: a Godot resource pack that replaces the game's scripts and shaders.
 
 The game reads `latest.json` from raw.githubusercontent.com when it starts, downloads a newer patch in the background, and loads it the next time it opens. The repository must be public for phones to reach it.
+
+## Beta testers
+Download the game: https://github.com/eqtitan/basslake-updates/raw/updates/apk/BassLake.apk
+Install it once. After that, the game updates itself when you open it.

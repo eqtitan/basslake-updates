@@ -1,6 +1,6 @@
 {
-	"build": 9,
+	"build": 10,
 	"min_apk": 7,
-	"file": "patches/build-9.pck",
-	"notes": "Beta feedback form (dock menu and pause menu). Touch buttons hidden behind menus."
+	"file": "patches/build-10.pck",
+	"notes": "How-to-play tutorial before the first day; bigger, clearer text and layout on phones."
 }

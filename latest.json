@@ -1,6 +1,6 @@
 {
-	"build": 10,
+	"build": 11,
 	"min_apk": 7,
-	"file": "patches/build-10.pck",
-	"notes": "How-to-play tutorial before the first day; bigger, clearer text and layout on phones."
+	"file": "patches/build-11.pck",
+	"notes": "Catch screen, five bass species, simulated population with fry schools, legendary bass, smaller map and lure cam."
 }

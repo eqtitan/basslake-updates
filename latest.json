@@ -1,6 +1,6 @@
 {
-	"build": 12,
+	"build": 13,
 	"min_apk": 7,
-	"file": "patches/build-12.pck",
-	"notes": "Tournament balance: rivals now fish the same bass population you do. Fun days pay $20 per pound."
+	"file": "patches/build-13.pck",
+	"notes": "Bending rod, angler with arms, two-thumb controls, cleaner menus, fights that depend on fish size, line snaps when too tight, vibration (needs app 0.6.2)."
 }

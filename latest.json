@@ -1,6 +1,6 @@
 {
-	"build": 14,
+	"build": 15,
 	"min_apk": 7,
-	"file": "patches/build-14.pck",
-	"notes": "Five real US bass lakes: Lake Fork, Sam Rayburn, Lake St. Clair, Lake Toho and Lake Okeechobee. Pick one with Choose lake at the dock."
+	"file": "patches/build-15.pck",
+	"notes": "Real lake bottoms: all five lakes now use official government survey depths (TWDB, NOAA, FWC, USGS). Lake Okeechobee's fishing area moved a little east so it sits on surveyed water."
 }

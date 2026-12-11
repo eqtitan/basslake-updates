@@ -1,6 +1,6 @@
 {
-	"build": 14,
+	"build": 15,
 	"min_apk": 7,
-	"file": "patches/build-14.pck",
-	"notes": "Five real US bass lakes: Lake Fork, Sam Rayburn, Lake St. Clair, Lake Toho and Lake Okeechobee. Pick one with Choose lake at the dock."
+	"file": "patches/build-15.pck",
+	"notes": "New boat: a detailed bass boat with a sunken cockpit, rounded console and seats, and a shaped outboard and trolling motor. Includes the five real lakes from build 14."
 }

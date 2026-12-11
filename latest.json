@@ -2,5 +2,5 @@
 	"build": 15,
 	"min_apk": 7,
 	"file": "patches/build-15.pck",
-	"notes": "Real lake bottoms: all five lakes now use official government survey depths (TWDB, NOAA, FWC, USGS). Lake Okeechobee's fishing area moved a little east so it sits on surveyed water."
+	"notes": "New boat: a detailed bass boat with a sunken cockpit, rounded console and seats, and a shaped outboard and trolling motor. Includes the five real lakes from build 14."
 }

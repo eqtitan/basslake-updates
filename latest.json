@@ -1,6 +1,6 @@
 {
-	"build": 13,
+	"build": 14,
 	"min_apk": 7,
-	"file": "patches/build-13.pck",
-	"notes": "Bending rod, angler with arms, two-thumb controls, cleaner menus, fights that depend on fish size, line snaps when too tight, vibration (needs app 0.6.2)."
+	"file": "patches/build-14.pck",
+	"notes": "Five real US bass lakes: Lake Fork, Sam Rayburn, Lake St. Clair, Lake Toho and Lake Okeechobee. Pick one with Choose lake at the dock."
 }

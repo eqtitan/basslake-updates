@@ -1,6 +1,6 @@
 {
-	"build": 16,
+	"build": 17,
 	"min_apk": 7,
-	"file": "patches/build-16.pck",
-	"notes": "Real lake bottoms: all five lakes now use official government survey depths (TWDB, NOAA, FWC, USGS). Lake Okeechobee's fishing area moved a little east so it sits on surveyed water. Includes the new boat from build 15."
+	"file": "patches/build-17.pck",
+	"notes": "Sound and music, days that save when the app closes (and Back no longer quits), a Day length setting (10, 20 or 30 minutes), an easy first fish for new players, and a cleaner fishing screen with one big cast and tension bar."
 }

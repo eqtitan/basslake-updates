@@ -1,6 +1,6 @@
 {
-	"build": 17,
+	"build": 18,
 	"min_apk": 7,
-	"file": "patches/build-17.pck",
-	"notes": "Sound and music, days that save when the app closes (and Back no longer quits), a Day length setting (10, 20 or 30 minutes), an easy first fish for new players, and a cleaner fishing screen with one big cast and tension bar."
+	"file": "patches/build-18.pck",
+	"notes": "Beta label: the build number now shows under the map so screenshots say which version you're on. Everything from build 17 included."
 }

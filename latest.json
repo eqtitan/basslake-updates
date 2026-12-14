@@ -1,6 +1,6 @@
 {
-	"build": 18,
+	"build": 19,
 	"min_apk": 7,
-	"file": "patches/build-18.pck",
-	"notes": "Beta label: the build number now shows under the map so screenshots say which version you're on. Everything from build 17 included."
+	"file": "patches/build-19.pck",
+	"notes": "Real-lake scenery: regional woods, houses, docks and boathouses, standing timber, cypress and palms, grass lines, lily pads, hydrilla mats, driftwood, channel markers and herons on all five real lakes. Faster loading on Okeechobee. Everything from build 18 included."
 }

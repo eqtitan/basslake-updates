@@ -1,6 +1,6 @@
 {
-	"build": 19,
+	"build": 20,
 	"min_apk": 7,
-	"file": "patches/build-19.pck",
-	"notes": "Real-lake scenery: regional woods, houses, docks and boathouses, standing timber, cypress and palms, grass lines, lily pads, hydrilla mats, driftwood, channel markers and herons on all five real lakes. Faster loading on Okeechobee. Everything from build 18 included."
+	"file": "patches/build-20.pck",
+	"notes": "Save a picture of your big catches (fish over 3 lb, legends and personal bests) to your phone's Pictures folder. Behind the scenes: the code for the coming Play Store version (unlock, free lake days, small tournaments); in this beta every lake and full tournament stays open. Everything from build 19 included."
 }

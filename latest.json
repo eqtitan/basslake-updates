@@ -1,6 +1,6 @@
 {
-	"build": 20,
+	"build": 21,
 	"min_apk": 7,
-	"file": "patches/build-20.pck",
-	"notes": "Save a picture of your big catches (fish over 3 lb, legends and personal bests) to your phone's Pictures folder. Behind the scenes: the code for the coming Play Store version (unlock, free lake days, small tournaments); in this beta every lake and full tournament stays open. Everything from build 19 included."
+	"file": "patches/build-21.pck",
+	"notes": "Four new legendary bass, one on each of Sam Rayburn, St. Clair, Toho and Okeechobee. New beta setting \"Play as free version\" shows the coming free (Rookie) side with a pretend Pro button; nothing is ever charged in the beta. Everything from build 20 included."
 }

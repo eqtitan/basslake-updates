@@ -1,6 +1,6 @@
 {
-	"build": 21,
+	"build": 22,
 	"min_apk": 7,
-	"file": "patches/build-21.pck",
-	"notes": "Four new legendary bass, one on each of Sam Rayburn, St. Clair, Toho and Okeechobee. New beta setting \"Play as free version\" shows the coming free (Rookie) side with a pretend Pro button; nothing is ever charged in the beta. Everything from build 20 included."
+	"file": "patches/build-22.pck",
+	"notes": "Cleaned-up angler: a smoother new figure (jersey, cap, wrap-around sunglasses, proper hands and boots) on the catch screen and on the boat, and a photo light on the catch screen so the angler is no longer a dark silhouette against the sky. Everything from build 21 included."
 }

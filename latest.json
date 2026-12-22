@@ -1,6 +1,6 @@
 {
-	"build": 22,
+	"build": 23,
 	"min_apk": 7,
-	"file": "patches/build-22.pck",
-	"notes": "Cleaned-up angler: a smoother new figure (jersey, cap, wrap-around sunglasses, proper hands and boots) on the catch screen and on the boat, and a photo light on the catch screen so the angler is no longer a dark silhouette against the sky. Everything from build 21 included."
+	"file": "patches/build-23.pck",
+	"notes": "New look and an easier start: rippling water that mirrors the sky, a foam wake, and a wooded Home Lake with cabins, docks and plants. New anglers learn on the water with short prompts. WEIGH IN now asks before ending the day. More bass on the real lakes."
 }

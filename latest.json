@@ -1,6 +1,6 @@
 {
-	"build": 25,
+	"build": 26,
 	"min_apk": 7,
-	"file": "patches/build-25.pck",
-	"notes": "New angler and new bass. The angler has a real face, hands with fingers, a tournament jersey and a proper spinning reel. Largemouth, smallmouth and spotted bass each have their own model with scales, gill covers and open mouths."
+	"file": "patches/build-26.pck",
+	"notes": "New prices: gear costs about half as much, so there is something to buy every few days. Four tournament levels, from Club to Championship. Rivals get tougher when you move up, not as days pass. The dock shows your next upgrade."
 }

@@ -1,6 +1,6 @@
 {
-	"build": 24,
+	"build": 25,
 	"min_apk": 7,
-	"file": "patches/build-24.pck",
-	"notes": "Four times as many bass in every lake. Fixed: after an update downloaded in the background, Back to the dock could get stuck on the weigh-in screen."
+	"file": "patches/build-25.pck",
+	"notes": "New angler and new bass. The angler has a real face, hands with fingers, a tournament jersey and a proper spinning reel. Largemouth, smallmouth and spotted bass each have their own model with scales, gill covers and open mouths."
 }

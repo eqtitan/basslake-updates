@@ -1,6 +1,6 @@
 {
-	"build": 23,
+	"build": 24,
 	"min_apk": 7,
-	"file": "patches/build-23.pck",
-	"notes": "New look and an easier start: rippling water that mirrors the sky, a foam wake, and a wooded Home Lake with cabins, docks and plants. New anglers learn on the water with short prompts. WEIGH IN now asks before ending the day. More bass on the real lakes."
+	"file": "patches/build-24.pck",
+	"notes": "Four times as many bass in every lake. Fixed: after an update downloaded in the background, Back to the dock could get stuck on the weigh-in screen."
 }

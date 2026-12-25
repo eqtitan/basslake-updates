@@ -1,6 +1,6 @@
 {
-	"build": 26,
+	"build": 27,
 	"min_apk": 7,
-	"file": "patches/build-26.pck",
-	"notes": "New prices: gear costs about half as much, so there is something to buy every few days. Four tournament levels, from Club to Championship. Rivals get tougher when you move up, not as days pass. The dock shows your next upgrade."
+	"file": "patches/build-27.pck",
+	"notes": "Bass jump clear of the water: tap HOOK while they're up. Topwater blow-ups that can miss and come back. Schools of bass with gulls over them. Three daily goals, a fish log to fill, and paint for your boat."
 }

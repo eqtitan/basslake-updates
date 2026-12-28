@@ -1,6 +1,6 @@
 {
-	"build": 29,
+	"build": 30,
 	"min_apk": 7,
-	"file": "patches/build-29.pck",
-	"notes": "A new look: clear water with weeds, rocks and lily pads, a view from above while fishing, a line tension gauge, detailed lures and bass, and a new catch screen. Landscape only."
+	"file": "patches/build-30.pck",
+	"notes": "New catch screen: a close-up of your fish at golden hour, and largemouth, smallmouth and spotted bass are now easy to tell apart."
 }

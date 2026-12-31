@@ -1,6 +1,6 @@
 {
-	"build": 31,
+	"build": 32,
 	"min_apk": 7,
-	"file": "patches/build-31.pck",
-	"notes": "The angler has a new look: a padded fishing vest, a creased jacket, and a more detailed face, beard, cap and hands."
+	"file": "patches/build-32.pck",
+	"notes": "A cleaner fishing screen: one gold CAST/REEL button, the lure picker above it, and a line bar that appears when a fish is on. Nothing covers the lure any more."
 }

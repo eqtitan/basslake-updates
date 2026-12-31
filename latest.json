@@ -1,6 +1,6 @@
 {
-	"build": 30,
+	"build": 31,
 	"min_apk": 7,
-	"file": "patches/build-30.pck",
-	"notes": "New catch screen: a close-up of your fish at golden hour, and largemouth, smallmouth and spotted bass are now easy to tell apart."
+	"file": "patches/build-31.pck",
+	"notes": "The angler has a new look: a padded fishing vest, a creased jacket, and a more detailed face, beard, cap and hands."
 }

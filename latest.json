@@ -1,6 +1,6 @@
 {
-	"build": 33,
+	"build": 34,
 	"min_apk": 7,
-	"file": "patches/build-33.pck",
-	"notes": "Big graphics upgrade: better water, light and plants, a zoom when a bass jumps, polarized shades that help you spot fish, and a Pro offer at the dock."
+	"file": "patches/build-34.pck",
+	"notes": "Menus now scroll when your finger starts on a button. More tools on the admin screen."
 }

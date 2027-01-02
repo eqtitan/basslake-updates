@@ -1,6 +1,6 @@
 {
-	"build": 32,
+	"build": 33,
 	"min_apk": 7,
-	"file": "patches/build-32.pck",
-	"notes": "A cleaner fishing screen: one gold CAST/REEL button, the lure picker above it, and a line bar that appears when a fish is on. Nothing covers the lure any more."
+	"file": "patches/build-33.pck",
+	"notes": "Big graphics upgrade: better water, light and plants, a zoom when a bass jumps, polarized shades that help you spot fish, and a Pro offer at the dock."
 }
